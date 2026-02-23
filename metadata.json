@@ -1,0 +1,9 @@
+{
+  "name": "AstroHub",
+  "description": "Seu universo em um só lugar. O ecossistema astronômico completo com mapa do céu 3D, IA explicativa, academia e comunidade.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}

@@ -1,0 +1,43 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-space-black: #020617;
+  --color-space-deep: #0f172a;
+  --color-space-purple: #3b0764;
+  --color-nebula-violet: #7c3aed;
+  --color-star-white: #f8fafc;
+}
+
+:root {
+  --app-brightness: 100%;
+}
+
+.night-vision {
+  --color-space-black: #050000;
+  --color-space-deep: #100000;
+  --color-space-purple: #200000;
+  --color-nebula-violet: #990000;
+  --color-star-white: #ff3333;
+  --color-emerald-400: #660000;
+  --color-amber-400: #880000;
+  --color-rose-400: #aa0000;
+}
+
+body {
+  @apply bg-space-black text-star-white font-sans antialiased overflow-x-hidden;
+  filter: brightness(var(--app-brightness));
+  transition: filter 0.3s ease;
+}
+
+.glass-panel {
+  @apply bg-white/5 backdrop-blur-lg border border-white/10 rounded-2xl;
+}
+
+.nebula-gradient {
+  background: radial-gradient(circle at 50% 50%, var(--color-space-purple) 0%, var(--color-space-black) 100%);
+}
